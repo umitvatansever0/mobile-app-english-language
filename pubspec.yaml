@@ -33,6 +33,7 @@ flutter:
   uses-material-design: true
   assets:
     - assets/data/words.json
+    - assets/images/words/
   fonts:
     - family: Nunito
       fonts:
