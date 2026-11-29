@@ -26,6 +26,7 @@ class _StudyScreenState extends State<StudyScreen> {
   static const _categoryIcons = {
     StudyCategory.nouns: Icons.abc_rounded,
     StudyCategory.verbs: Icons.directions_run_rounded,
+    StudyCategory.phrasalVerbs: Icons.link_rounded,
     StudyCategory.adjectives: Icons.palette_rounded,
     StudyCategory.adverbs: Icons.schedule_rounded,
     StudyCategory.other: Icons.more_horiz_rounded,

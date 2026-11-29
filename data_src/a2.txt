@@ -234,3 +234,25 @@ although|-e rağmen;gerçi;her ne kadar|conj|general|Although it was cold, we we
 if|eğer;-se;-sa|conj|general|If it rains, we'll stay home.|Yağmur yağarsa evde kalırız.
 so|bu yüzden;böylece;çok|conj|general|I was tired, so I went to bed.|Yorgundum, bu yüzden yattım.
 while|-ken;iken|conj|time|I listen to music while I cook.|Yemek yaparken müzik dinlerim.
+
+# Ek kelimeler ve phrasal verbs
+receipt|fiş;makbuz|n|shopping|Keep the receipt in case you need to return it.|Ürünü iade etmen gerekirse diye fişi sakla.
+pavement|kaldırım;yaya kaldırımı|n|city|Cyclists should stay off the pavement.|Bisikletliler kaldırıma çıkmamalı.
+queue|kuyruk;sıra|n|shopping|There was a long queue at the checkout.|Kasada uzun bir kuyruk vardı.
+cashier|kasiyer;kasa görevlisi|n|shopping|I gave the cashier a twenty-pound note.|Kasiyere yirmi sterlinlik bir banknot verdim.
+accommodation|konaklama;kalacak yer|n|travel|We're looking for cheap accommodation near the station.|İstasyon yakınında ucuz bir konaklama yeri arıyoruz.
+luggage|bagaj;eşyalar;valizler|n|travel|We left our luggage at the hotel.|Bagajımızı otelde bıraktık.
+pedestrian|yaya|n|city|Cars must stop for pedestrians at this crossing.|Arabalar bu geçitte yayalar için durmalı.
+wasteful|savurgan;israf eden|adj|general|Leaving the lights on all day is wasteful.|Işıkları bütün gün açık bırakmak israftır.
+aisle|koridor;raflar arasındaki geçit|n|shopping|The pasta is in the next aisle.|Makarna bir sonraki market koridorunda.
+staircase|merdiven|n|home|There's a narrow staircase at the back of the house.|Evin arka tarafında dar bir merdiven var.
+balcony|balkon|n|home|We had breakfast on the balcony.|Kahvaltıyı balkonda yaptık.
+roadworks|yol çalışması;yol çalışmaları|n|travel|The bus was late because of roadworks.|Otobüs yol çalışması yüzünden gecikti.
+turn on|açmak;çalıştırmak|pv|home|Can you turn on the light?|Işığı açabilir misin?
+turn off|kapatmak;söndürmek|pv|home|Turn off the oven when the food is ready.|Yemek hazır olduğunda fırını kapat.
+pick up|almaya gitmek;gidip almak;alıp götürmek|pv|travel|Can you pick me up from the station?|Beni istasyondan alabilir misin?
+look for|aramak|pv|daily|I'm looking for my keys.|Anahtarlarımı arıyorum.
+look after|bakmak;göz kulak olmak;ilgilenmek|pv|family|Who will look after the cat while we're away?|Biz yokken kediye kim bakacak?
+try on|üzerinde denemek;giyip denemek;denemek|pv|clothes|Can I try on these trousers?|Bu pantolonu deneyebilir miyim?
+fill in|doldurmak|pv|daily|Please fill in this form before your visit.|Ziyaretinden önce lütfen bu formu doldur.
+find out|öğrenmek;ortaya çıkarmak|pv|daily|I'll find out what time the shop closes.|Dükkânın kaçta kapandığını öğreneceğim.

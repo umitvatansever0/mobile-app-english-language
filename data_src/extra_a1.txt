@@ -242,8 +242,8 @@ eat|v|yiyip bitirmek;atıştırmak;karın doyurmak;tüketmek|consume;dine|
 drink|v|içki içmek;yudumlamak;içip bitirmek;içmek fiili|sip;swallow|
 cook|v|pişirmek;hazırlamak;yemek pişirmek;aşçılık yapmak|bake;prepare;fry|
 sleep|v|uyku uyumak;yatmak;dinlenmek;kestirmek|rest;nap;doze|wake
-wake up|v|kalkmak;ayılmak;uyanıp kalkmak;uyandırmak|awaken;get up|fall asleep
-get up|v|ayağa kalkmak;doğrulmak;uyanmak;kalkmak fiili|rise;stand up|lie down
+wake up|pv|kalkmak;ayılmak;uyanıp kalkmak;uyandırmak|awaken;get up|fall asleep
+get up|pv|ayağa kalkmak;doğrulmak;uyanmak;kalkmak fiili|rise;stand up|lie down
 live|v|yaşamak;hayatta olmak;oturmak;ikamet etmek|reside;exist;dwell|die
 work|v|iş yapmak;emek vermek;çalışmak fiili;işe yaramak|labour;operate;function|rest
 study|v|öğrenim görmek;tahsil yapmak;incelemek;araştırmak|learn;examine;research|

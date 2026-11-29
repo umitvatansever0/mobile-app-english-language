@@ -23,7 +23,7 @@ Türkçe konuşanlar için İngilizce kelime kartları uygulaması (Flutter — 
   - Kota dolunca paywall açılır ve **"Reklam izle, +5 kelime"** seçeneği sunulur (günde en fazla 3 reklam; `AppConfig` içinden değiştirilebilir).
   - Ücretsiz sürümde banner reklam gösterilir, kart ekranında gösterilmez.
 - **Premium:** Sınırsız kelime, 50/100'lük seanslar, kategoriler ve konu desteleri, ek modlar, reklamsız deneyim
-- **Kelime verisi:** 1386 kelime, 6 seviye (A1: 402, A2: 235, B1: 293, B2: 186, C1: 142, C2: 128). Her kelimede Türkçe karşılıklar, kelime türü, konu ve Türkçe çevirili örnek cümle var. Yeni kelimeler kullanıcının hedef seviyesinden gelir; hedef seviye bitince bir alt seviyeye geçilir.
+- **Kelime verisi:** A1–C2 seviyelerinde 1506 kelime ve ifade (A1: 422, A2: 255, B1: 313, B2: 206, C1: 162, C2: 148). Her kayıtta Türkçe karşılık, kelime türü, konu ve Türkçe çevirili örnek cümle var. 50 phrasal verb normal oturumlarda da çıkar. Premium'da **Çalış → Kelime türü → Phrasal verbs** filtresiyle yalnızca bunlar çalışılabilir. Yeni kelimeler hedef seviyeden gelir, hedef seviye bitince bir alt seviyeye geçilir.
 
 ## Yerelde çalıştırma
 

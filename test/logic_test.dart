@@ -196,6 +196,45 @@ void main() {
       }
     });
 
+    test('yayındaki kartların yazılı okunuşları korunur', () {
+      final published = words.where((word) => word.pronunciation != null);
+      expect(published.length, greaterThanOrEqualTo(1386));
+      final apple = words.singleWhere((word) => word.id == 'a1_apple_n');
+      expect(apple.pronunciation, isNotEmpty);
+      expect(Word.fromJson(apple.toJson()).pronunciation, apple.pronunciation);
+      expect(words.singleWhere((word) => word.id == 'a1_spoon_n').pronunciation, isNull);
+    });
+
+    test('phrasal verb filtresi tüm seviyelerde çalışır ve eski kimlikleri korur', () {
+      final now = DateTime(2026, 10, 26);
+      for (final level in levelOrder) {
+        final session = buildSession(
+          words: words,
+          progress: {},
+          request: SessionRequest(
+            size: 8,
+            level: level,
+            categories: {StudyCategory.phrasalVerbs},
+          ),
+          now: now,
+          random: Random(1),
+        );
+        expect(session, hasLength(8));
+        expect(session.every((word) => word.level == level), isTrue);
+        expect(session.every((word) => word.pos == PartOfSpeech.phrasalVerb), isTrue);
+      }
+
+      const savedIds = ['a1_wake_up_v', 'a1_get_up_v'];
+      final knownVerbs = words.where((word) => savedIds.contains(word.id)).toList();
+      final session = buildSession(
+        words: knownVerbs,
+        progress: {},
+        request: const SessionRequest(size: 2, level: 'A1', categories: {StudyCategory.verbs}),
+        now: now,
+      );
+      expect(session.map((word) => word.id), unorderedEquals(savedIds));
+    });
+
     test('yeni kelimeler hedef seviyeden gelir (C1 hedefi A1 kelimesi getirmez)', () {
       for (final target in ['B2', 'C1', 'C2']) {
         final s = buildSession(

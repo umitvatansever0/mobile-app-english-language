@@ -7,6 +7,7 @@ import '../state/app_state.dart';
 import '../theme/app_theme.dart';
 import '../widgets/chunky.dart';
 import '../widgets/common.dart';
+import '../widgets/word_illustration.dart';
 import 'paywall_screen.dart';
 
 class WordsScreen extends StatefulWidget {
@@ -215,16 +216,30 @@ class _WordDetail extends StatelessWidget {
     final cs = Theme.of(context).colorScheme;
     final p = app.progressOf(word.id);
     return SafeArea(
-      child: Padding(
+      child: SingleChildScrollView(
         padding: const EdgeInsets.all(24),
         child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
           Row(children: [
             Expanded(child: Text(word.en, style: const TextStyle(fontSize: 32, fontWeight: FontWeight.w800))),
             IconButton(iconSize: 32, color: cs.primary, icon: const Icon(Icons.volume_up_rounded), onPressed: () => app.tts.speak(word.en)),
           ]),
-          Text('${word.pos.label} · ${word.level} · ${topicLabels[word.topic] ?? word.topic}', style: TextStyle(color: cs.onSurfaceVariant)),
-          const SizedBox(height: 12),
-          Text(word.tr.join(', '), style: TextStyle(fontSize: 20, color: cs.primary, fontWeight: FontWeight.w700)),
+          Row(
+            children: [
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text('${word.pos.label} · ${word.level} · ${topicLabels[word.topic] ?? word.topic}', style: TextStyle(color: cs.onSurfaceVariant)),
+                    if (word.pronunciation case final pronunciation?)
+                      Text('Okunuşu: $pronunciation', style: TextStyle(color: cs.onSurfaceVariant, fontWeight: FontWeight.w600)),
+                    const SizedBox(height: 12),
+                    Text(word.tr.join(', '), style: TextStyle(fontSize: 20, color: cs.primary, fontWeight: FontWeight.w700)),
+                  ],
+                ),
+              ),
+              WordIllustration(word: word),
+            ],
+          ),
           if (word.synonyms.isNotEmpty) ...[
             const SizedBox(height: 6),
             Text('Eş anlamlı: ${word.synonyms.join(', ')}', style: TextStyle(color: cs.onSurfaceVariant, fontWeight: FontWeight.w600)),

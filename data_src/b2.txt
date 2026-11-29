@@ -185,3 +185,25 @@ welfare|refah;sosyal yardım|n|society|The government is responsible for public 
 whereas|oysa;-iken|conj|academic|I like tea, whereas my wife prefers coffee.|Ben çay severim, oysa eşim kahveyi tercih eder.
 widespread|yaygın|adj|society|The use of smartphones is widespread.|Akıllı telefon kullanımı yaygın.
 withdraw|çekmek;geri çekmek|v|finance|I need to withdraw some money.|Biraz para çekmem lazım.
+
+# Ek kelimeler ve phrasal verbs
+accountability|hesap verebilirlik;hesap verme sorumluluğu|n|business|Publishing the results improves accountability.|Sonuçları yayımlamak hesap verebilirliği artırır.
+bottleneck|darboğaz;dar boğaz|n|work|Manual approval is the main bottleneck in the process.|Elle onaylama, süreçteki ana darboğazdır.
+backlog|birikmiş iş;iş yığını|n|work|We hired two people to clear the backlog.|Birikmiş işleri bitirmek için iki kişi işe aldık.
+disruption|aksama;kesinti|n|business|The strike caused major disruption to rail services.|Grev, tren seferlerinde ciddi aksamalara yol açtı.
+trade-off|ödünleşim;bir avantaj için başka bir avantajdan ödün verme|n|business|There's a trade-off between speed and accuracy.|Hız ile doğruluk arasında bir tercih yapmak gerekiyor.
+cost-effective|maliyet etkin;uygun maliyetli;ekonomik|adj|business|Repairing the machine is more cost-effective than replacing it.|Makineyi onarmak, değiştirmekten daha uygun maliyetli.
+overwhelming|bunaltıcı;baş edilmesi zor|adj|feelings|The amount of information was overwhelming at first.|Bilgi miktarı başta bunaltıcıydı.
+streamline|sadeleştirip verimli hâle getirmek;daha verimli hâle getirmek|v|work|The new form will streamline the application process.|Yeni form başvuru sürecini daha verimli hâle getirecek.
+overdue|gecikmiş;süresi geçmiş;vadesi geçmiş|adj|work|Two payments are already overdue.|İki ödemenin vadesi çoktan geçti.
+defective|kusurlu;arızalı|adj|work|We returned the defective part to the supplier.|Kusurlu parçayı tedarikçiye iade ettik.
+forecast|öngörü;tahmin|n|business|The sales forecast was revised after the first quarter.|İlk çeyrekten sonra satış tahmini güncellendi.
+rationing|karneyle dağıtım;kotalı paylaşım;tüketimi sınırlama|n|society|The drought led to water rationing in several towns.|Kuraklık birkaç kasabada su tüketimine kota getirilmesine yol açtı.
+carry out|yürütmek;gerçekleştirmek;uygulamak|pv|work|We carried out a safety inspection last week.|Geçen hafta güvenlik denetimi yaptık.
+bring up|gündeme getirmek;konuyu açmak|pv|work|She brought up a concern about the schedule.|Takvimle ilgili bir endişesini gündeme getirdi.
+set up|kurmak;oluşturmak|pv|business|They set up a new company last year.|Geçen yıl yeni bir şirket kurdular.
+point out|belirtmek;dikkat çekmek;işaret etmek|pv|work|He pointed out a mistake in the report.|Rapordaki bir hataya dikkat çekti.
+rule out|ihtimal dışı bırakmak;olasılık dışı bırakmak;elemek|pv|general|We can't rule out a technical fault yet.|Teknik arıza ihtimalini henüz eleyemeyiz.
+follow up|takip etmek;yeniden iletişime geçmek|pv|work|I'll follow up with the supplier next week.|Gelecek hafta konuyu takip etmek için tedarikçiyle tekrar iletişime geçeceğim.
+step down|görevden ayrılmak;istifa etmek|pv|business|The chair agreed to step down at the end of the year.|Başkan yıl sonunda görevden ayrılmayı kabul etti.
+scale up|ölçeğini büyütmek;kapasiteyi artırmak;ölçeği büyütmek|pv|business|We plan to scale up production next year.|Gelecek yıl üretim kapasitesini artırmayı planlıyoruz.
