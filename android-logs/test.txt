@@ -1,0 +1,35 @@
+
+::group::✅ Passing tests
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: AnswerChecker birebir ve büyük/küçük harf
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: AnswerChecker Türkçe karakter olmadan yazılan cevap doğru sayılır
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: AnswerChecker küçük yazım hatası neredeyse doğru
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: AnswerChecker kısa kelimede yazım hatası kabul edilmez
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: AnswerChecker parantez içi açıklama yok sayılır
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: AnswerChecker İngilizcede "to" ve artikel yok sayılır
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: AnswerChecker yanlış ve boş cevap
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: SM-2 doğru + Biliyorum: 1 gün, sonra 6 gün
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: SM-2 yanlış cevap etiketten bağımsız olarak hata listesine girer
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: SM-2 yanlış kelime art arda 3 oturum doğru bilinene kadar hata listesinde kalır
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: SM-2 eski sürümden kalan sayaçsız hata kaydı da 3 oturum sürer
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: SM-2 ease 1.3 altına inmez
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: Kota günlük 35 + reklam başına 5, en fazla 3 reklam
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: Seri art arda günler seriyi artırır, gün atlanınca sıfırlanır
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: Seri seri dondurma bir kaçırılan günü kurtarır
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: Rozetler eşik aşılınca kazanılır, tekrar verilmez
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: Rozetler rozet kimlikleri benzersiz
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: Kelime verisi ve oturum veri geçerli
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: Kelime verisi ve oturum oturum yeni kelimelerle dolar, seviye filtresine uyar
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: Kelime verisi ve oturum altı seviyenin hepsinde kelime var
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: Kelime verisi ve oturum yayındaki kartların yazılı okunuşları korunur
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: Kelime verisi ve oturum phrasal verb filtresi tüm seviyelerde çalışır ve eski kimlikleri korur
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: Kelime verisi ve oturum yeni kelimeler hedef seviyeden gelir (C1 hedefi A1 kelimesi getirmez)
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: Kelime verisi ve oturum hedef seviye bitince bir alt seviyeye geçer
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: Kelime verisi ve oturum zamanı gelen tekrarlar önce gelir
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: Kelime verisi ve oturum hata listesindekiler zamanı gelmese de normal oturuma girer
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: Kelime verisi ve oturum hata oturumu sadece hata listesindekileri içerir
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: Kelime verisi ve oturum çoktan seçmeli seçenekleri doğru cevabı içermez ve tekrarsız
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/logic_test.dart: Seslendirme sadece en-US sesleri seçilir, çevrimdışı kaliteli ses öne geçer
+✅ /home/runner/work/mobile-app-english-language/mobile-app-english-language/test/word_illustration_test.dart: illustrated entries cover all six levels and use bundled assets
+::endgroup::
+
+🎉 30 tests passed.

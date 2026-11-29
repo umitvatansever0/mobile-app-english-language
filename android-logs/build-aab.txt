@@ -1,0 +1,5 @@
+Font asset "CupertinoIcons.ttf" was tree-shaken, reducing it from 257628 to 844 bytes (99.7% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 9024 bytes (99.5% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Caught exception: Already watching path: /home/runner/work/mobile-app-english-language/mobile-app-english-language/android
+Running Gradle task 'bundleRelease'...                             10.8s
+✓ Built build/app/outputs/bundle/release/app-release.aab (61.4MB)
