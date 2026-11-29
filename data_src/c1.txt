@@ -141,3 +141,25 @@ utilise|kullanmak;yararlanmak|v|academic|We must utilise all available resources
 viable|uygulanabilir;yaşayabilir|adj|business|Is this a viable business idea?|Bu uygulanabilir bir iş fikri mi?
 vulnerable|savunmasız;hassas;korunmasız|adj|society|Old people are vulnerable in cold weather.|Yaşlılar soğuk havada savunmasızdır.
 whereby|ki bununla;ki o sayede|conj|academic|They introduced a system whereby workers can share ideas.|Çalışanların fikir paylaşabildiği bir sistem getirdiler.
+
+# Ek kelimeler ve phrasal verbs
+conscientious|özenli;görevine bağlı;vicdanlı|adj|character|She's a conscientious inspector who checks every detail.|Her ayrıntıyı kontrol eden özenli bir denetçi.
+inadvertent|kasıtsız;istemeden yapılan|adj|general|The omission was inadvertent and quickly corrected.|Eksiklik kasıtsızdı ve hemen giderildi.
+resilience|dayanıklılık;toparlanma becerisi;direnç|n|character|The community showed remarkable resilience after the flood.|Halk selden sonra olağanüstü bir toparlanma gücü gösterdi.
+discrepancy|tutarsızlık;uyuşmazlık;uyumsuzluk|n|work|The auditor noticed a discrepancy between the two reports.|Denetçi iki rapor arasında bir tutarsızlık fark etti.
+ramification|dolaylı sonuç;yansıma|n|academic|The ruling could have serious ramifications for smaller firms.|Kararın küçük şirketler için ciddi sonuçları olabilir.
+feasibility|uygulanabilirlik;yapılabilirlik|n|business|The team studied the feasibility of the proposed route.|Ekip önerilen güzergâhın uygulanabilirliğini inceledi.
+counterproductive|ters etki yaratan;amacına ters düşen|adj|work|Working longer hours can be counterproductive if staff are exhausted.|Çalışanlar bitkinse daha uzun saatler çalışmak ters etki yaratabilir.
+disproportionate|orantısız;ölçüsüz|adj|society|The fine seemed disproportionate to the offence.|Para cezası, ihlale kıyasla orantısız görünüyordu.
+rectify|düzeltmek;gidermek|v|work|We took immediate action to rectify the error.|Hatayı düzeltmek için hemen harekete geçtik.
+procurement|tedarik;satın alma|n|business|The organisation revised its procurement policy.|Kurum satın alma politikasını gözden geçirdi.
+defer|ertelemek;ileri tarihe bırakmak|v|academic|The committee voted to defer its decision until June.|Komite, kararı hazirana ertelemek için oy kullandı.
+contentious|tartışmalı;ihtilaflı|adj|society|The most contentious part of the proposal concerns funding.|Teklifin en tartışmalı kısmı finansmanla ilgili.
+phase out|aşamalı olarak kaldırmak;kademeli olarak sona erdirmek|pv|business|The city will phase out its old diesel buses over five years.|Belediye eski dizel otobüslerini beş yıl içinde kademeli olarak hizmetten çekecek.
+draw up|hazırlamak;düzenlemek;taslağını hazırlamak|pv|work|The lawyers drew up a new agreement.|Avukatlar yeni bir anlaşma hazırladı.
+bail out|mali olarak kurtarmak;finansal destekle kurtarmak|pv|finance|The government refused to bail out the airline.|Hükümet hava yolu şirketini mali destekle kurtarmayı reddetti.
+ward off|savuşturmak;önlemek;uzak tutmak|pv|health|We used a spray to ward off mosquitoes.|Sivrisinekleri uzak tutmak için sprey kullandık.
+iron out|pürüzleri gidermek;aksaklıkları çözmek|pv|work|We need one more meeting to iron out the remaining issues.|Kalan pürüzleri gidermek için bir toplantıya daha ihtiyacımız var.
+crack down on|kararlı önlemler almak;sıkı denetim uygulamak|pv|law|The city decided to crack down on illegal dumping.|Belediye yasadışı atık dökümüne karşı sıkı önlemler almaya karar verdi.
+brush up on|bilgisini tazelemek;bildiği bir şeyi tekrar etmek|pv|school|I need to brush up on my German before the interview.|Mülakattan önce Almanca bilgimi tazelemem gerekiyor.
+pin down|kesin olarak belirlemek;tespit etmek|pv|work|We haven't managed to pin down the cause of the fault.|Arızanın nedenini henüz kesin olarak belirleyemedik.

@@ -264,8 +264,8 @@ eat|yemek;yemek yemek|v|food|We eat at seven.|Yedide yemek yeriz.
 drink|içmek|v|food|Drink some water.|Biraz su iç.
 cook|pişirmek;yemek yapmak|v|food|My father cooks very well.|Babam çok iyi yemek yapar.
 sleep|uyumak|v|daily|The baby sleeps a lot.|Bebek çok uyur.
-wake up|uyanmak|v|daily|I wake up at seven.|Yedide uyanırım.
-get up|kalkmak;yataktan kalkmak|v|daily|I get up early on weekdays.|Hafta içi erken kalkarım.
+wake up|uyanmak|pv|daily|I wake up at seven.|Yedide uyanırım.
+get up|kalkmak;yataktan kalkmak|pv|daily|I get up early on weekdays.|Hafta içi erken kalkarım.
 live|yaşamak;oturmak|v|daily|I live in Ankara.|Ankara'da yaşıyorum.
 work (verb)|çalışmak|v|work|She works in a hospital.|Bir hastanede çalışıyor.
 study|ders çalışmak;okumak;çalışmak|v|school|I study English every evening.|Her akşam İngilizce çalışırım.
@@ -403,3 +403,25 @@ fridge|buzdolabı|n|home|The milk is in the fridge.|Süt buzdolabında.
 health|sağlık|n|health|Health is important.|Sağlık önemlidir.
 medicine|ilaç|n|health|Take this medicine twice a day.|Bu ilacı günde iki kez al.
 headache|baş ağrısı|n|health|I have a headache.|Başım ağrıyor.
+
+# Ek kelimeler ve phrasal verbs
+spoon|kaşık|n|food|I need a spoon for my soup.|Çorbam için kaşığa ihtiyacım var.
+fork|çatal|n|food|Eat your salad with a fork.|Salatanı çatalla ye.
+bowl|kâse;tas|n|food|Put the fruit in a bowl.|Meyveleri bir kâseye koy.
+towel|havlu|n|home|There is a clean towel in the bathroom.|Banyoda temiz bir havlu var.
+soap|sabun|n|home|Wash your hands with soap.|Ellerini sabunla yıka.
+toothbrush|diş fırçası|n|daily|My toothbrush is blue.|Diş fırçam mavi.
+pillow|yastık|n|home|I need another pillow.|Bir yastığa daha ihtiyacım var.
+sock|çorap|n|clothes|I can't find my other sock.|Diğer çorabımı bulamıyorum.
+jeans|kot pantolon;kot|n|clothes|She wears jeans to school.|Okula kot pantolonla gidiyor.
+rainy|yağmurlu|adj|weather|It is a rainy morning.|Yağmurlu bir sabah.
+sunny|güneşli|adj|weather|It is sunny today.|Bugün hava güneşli.
+blanket|battaniye;örtü|n|home|I need a blanket. I'm cold.|Bir battaniyeye ihtiyacım var. Üşüyorum.
+sit down|oturmak;yerine oturmak|pv|daily|Please sit down here.|Lütfen buraya oturun.
+stand up|ayağa kalkmak;ayağa dikilmek|pv|daily|Stand up when I call your name.|Adını söylediğimde ayağa kalk.
+come in|içeri girmek;içeri gelmek|pv|greetings|Come in and have a seat.|İçeri gel ve otur.
+go out|dışarı çıkmak|pv|daily|Let's go out after lunch.|Öğle yemeğinden sonra dışarı çıkalım.
+put on|giymek;üstüne geçirmek|pv|clothes|Put on your coat before you go outside.|Dışarı çıkmadan önce montunu giy.
+take off|çıkarmak;üzerinden çıkarmak|pv|clothes|Please take off your shoes.|Lütfen ayakkabılarını çıkar.
+come back|geri gelmek;geri dönmek|pv|daily|Can you come back tomorrow?|Yarın geri gelebilir misin?
+go back|geri gitmek;geri dönmek|pv|daily|I need to go back home.|Eve geri dönmem gerekiyor.

@@ -292,3 +292,25 @@ variety|çeşitlilik;çeşit|n|general|There is a wide variety of food.|Çok çe
 various|çeşitli;türlü|adj|general|I've lived in various countries.|Çeşitli ülkelerde yaşadım.
 volunteer|gönüllü;gönüllü olmak|n|society|She works as a volunteer at the hospital.|Hastanede gönüllü olarak çalışıyor.
 worth|değer;değmek|adj|finance|The film is worth seeing.|Film görmeye değer.
+
+# Ek kelimeler ve phrasal verbs
+commute|işe gidip gelmek|v|work|I commute to work by train three days a week.|Haftada üç gün işe trenle gidip geliyorum.
+refund|para iadesi;ücret iadesi|n|shopping|I asked for a refund because the shoes were damaged.|Ayakkabılar hasarlı olduğu için para iadesi istedim.
+landlord|ev sahibi;kiraya veren|n|home|The landlord agreed to fix the heating.|Ev sahibi ısıtma sistemini tamir ettirmeyi kabul etti.
+tenant|kiracı|n|home|The tenant moved in at the start of May.|Kiracı mayıs başında eve taşındı.
+maintenance|bakım|n|work|The lift is closed for maintenance today.|Asansör bugün bakım nedeniyle hizmet dışı.
+shipment|sevkiyat;gönderi|n|work|We expect the next shipment on Friday.|Bir sonraki sevkiyatı cuma günü bekliyoruz.
+shortage|kıtlık;yetersizlik;eksiklik|n|work|The hotel has a shortage of staff this summer.|Otelde bu yaz personel eksikliği var.
+workload|iş yükü|n|work|My workload increased when a colleague went on leave.|Bir iş arkadaşım izne çıkınca iş yüküm arttı.
+feedback|geri bildirim;geribildirim|n|work|Could you give me feedback on my presentation?|Sunumum hakkında bana geri bildirim verebilir misin?
+misunderstand|yanlış anlamak|v|general|I misunderstood the instructions and went to the wrong office.|Talimatları yanlış anlayıp yanlış ofise gittim.
+inventory|stok;envanter|n|work|We check our inventory every Friday.|Her cuma stoklarımızı kontrol ederiz.
+supplier|tedarikçi|n|business|Our supplier sent the replacement parts yesterday.|Tedarikçimiz yedek parçaları dün gönderdi.
+give up|vazgeçmek;pes etmek;bırakmak|pv|general|Don't give up after one difficult lesson.|Tek bir zor dersten sonra pes etme.
+put off|ertelemek;geciktirmek|pv|work|We had to put off the meeting until Monday.|Toplantıyı pazartesiye ertelemek zorunda kaldık.
+run out of|elinde kalmamak;tükenmek;bitmek|pv|daily|We ran out of milk this morning.|Bu sabah sütümüz bitti.
+look forward to|dört gözle beklemek;sabırsızlıkla beklemek|pv|feelings|I look forward to meeting your team.|Ekibinle tanışmayı dört gözle bekliyorum.
+get along with|iyi geçinmek;anlaşmak|pv|people|I get along well with my new colleagues.|Yeni iş arkadaşlarımla iyi geçiniyorum.
+turn down|reddetmek;geri çevirmek|pv|work|She turned down the job offer.|İş teklifini geri çevirdi.
+sort out|çözmek;halletmek;düzene koymak|pv|work|Let's sort out the problem before we leave.|Gitmeden önce sorunu çözelim.
+hand in|teslim etmek;vermek|pv|school|Hand in your assignment by Friday.|Ödevini en geç cuma günü teslim et.

@@ -63,7 +63,9 @@ List<Word> buildSession({
   final rnd = random ?? math.Random();
   bool matches(Word w) =>
       (w.isCustom || _levelIncluded(w.level, request.level)) &&
-      (request.categories.isEmpty || request.categories.contains(w.pos.category)) &&
+      (request.categories.isEmpty ||
+          request.categories.contains(w.pos.category) ||
+          (w.pos == PartOfSpeech.phrasalVerb && request.categories.contains(StudyCategory.verbs))) &&
       (request.topics.isEmpty || request.topics.contains(w.topic));
 
   final pool = words.where(matches).toList();

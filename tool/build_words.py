@@ -13,7 +13,13 @@ import json, re, sys, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"]
-POS = {"n", "v", "adj", "adv", "pron", "prep", "conj", "num", "det", "int", "phr"}
+POS = {"n", "v", "adj", "adv", "pron", "prep", "conj", "num", "det", "int", "phr", "pv"}
+
+# Keep saved study progress when these existing verbs are reclassified.
+LEGACY_IDS = {
+    ("a1", "wake up", "pv"): "a1_wake_up_v",
+    ("a1", "get up", "pv"): "a1_get_up_v",
+}
 
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_")
@@ -60,7 +66,7 @@ for lvl in LEVELS:
         if key in seen_en:
             errors.append(f"{f.name}:{ln}: '{en}' ({pos}) zaten {seen_en[key]} içinde var"); continue
         seen_en[key] = f.name
-        wid = f"{lvl}_{slug(en)}_{pos}"
+        wid = LEGACY_IDS.get((lvl, en, pos), f"{lvl}_{slug(en)}_{pos}")
         if wid in seen:
             errors.append(f"{f.name}:{ln}: tekrar eden kelime '{en}' ({pos})"); continue
         seen.add(wid)

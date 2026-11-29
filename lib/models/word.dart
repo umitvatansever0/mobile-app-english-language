@@ -2,6 +2,7 @@
 enum PartOfSpeech {
   noun('n', 'İsim'),
   verb('v', 'Fiil'),
+  phrasalVerb('pv', 'Phrasal verb'),
   adjective('adj', 'Sıfat'),
   adverb('adv', 'Zarf'),
   pronoun('pron', 'Zamir'),
@@ -23,6 +24,7 @@ enum PartOfSpeech {
   StudyCategory get category => switch (this) {
         PartOfSpeech.noun => StudyCategory.nouns,
         PartOfSpeech.verb => StudyCategory.verbs,
+        PartOfSpeech.phrasalVerb => StudyCategory.phrasalVerbs,
         PartOfSpeech.adjective => StudyCategory.adjectives,
         PartOfSpeech.adverb => StudyCategory.adverbs,
         _ => StudyCategory.other,
@@ -32,6 +34,7 @@ enum PartOfSpeech {
 enum StudyCategory {
   nouns('İsim'),
   verbs('Fiil'),
+  phrasalVerbs('Phrasal verbs'),
   adjectives('Sıfat'),
   adverbs('Zarf'),
   other('Diğer');

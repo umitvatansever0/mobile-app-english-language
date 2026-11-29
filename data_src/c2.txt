@@ -127,3 +127,25 @@ vindicate|haklı çıkarmak;aklamak|v|law|The results vindicated his decision.|S
 volatile|değişken;uçucu;patlamaya hazır|adj|finance|The stock market is very volatile.|Borsa çok değişken.
 wary|temkinli;ihtiyatlı|adj|character|Be wary of strangers online.|İnternetteki yabancılara karşı temkinli ol.
 zealous|gayretli;ateşli;hevesli|adj|character|He is a zealous supporter of the cause.|Davanın hevesli bir destekçisi.
+
+# Ek kelimeler ve phrasal verbs
+equivocal|muğlak;iki anlama gelebilen;net olmayan|adj|academic|The witness gave an equivocal answer to a simple question.|Tanık basit bir soruya muğlak bir cevap verdi.
+intractable|çözümü çok zor;üstesinden gelinmesi güç|adj|academic|The talks stalled over an intractable dispute about water rights.|Su haklarıyla ilgili çözümü çok zor bir anlaşmazlık yüzünden görüşmeler tıkandı.
+obfuscate|bilerek anlaşılmaz hâle getirmek;örtbas etmek;bulanıklaştırmak|v|academic|The report used jargon to obfuscate the real cost.|Raporda gerçek maliyeti anlaşılmaz kılmak için teknik jargon kullanıldı.
+exonerate|aklamak;suçsuzluğunu ortaya koymak|v|law|New evidence helped exonerate the defendant.|Yeni deliller sanığın aklanmasına yardımcı oldu.
+recalcitrance|direnç;dik başlılık;kurallara inatla karşı gelme|n|character|The negotiations failed because of the board's recalcitrance.|Yönetim kurulunun inatçı direnci yüzünden görüşmeler başarısız oldu.
+intransigence|uzlaşmazlık;ödün vermezlik|n|character|The mediator blamed both sides for their intransigence.|Arabulucu uzlaşmaz tutumları nedeniyle her iki tarafı da suçladı.
+obsolescence|eskime;kullanımdan kalkma;güncelliğini yitirme|n|science|The design reduced the risk of early obsolescence.|Tasarım, ürünün erkenden kullanım dışı kalma riskini azalttı.
+insidious|sinsi;fark edilmeden zarar veren|adj|academic|Mould damage can be insidious in poorly ventilated buildings.|Yetersiz havalandırılan binalarda küf fark edilmeden zarar verebilir.
+digress|konudan sapmak;konu dışına çıkmak|v|academic|She tended to digress whenever the topic became uncomfortable.|Konu rahatsız edici hâle geldiğinde konudan sapma eğilimindeydi.
+preclude|olanaksız kılmak;engellemek;önünü kesmek|v|academic|Lack of funding may preclude further research.|Finansman eksikliği araştırmanın devam etmesini engelleyebilir.
+disavow|sahiplenmediğini açıklamak;benimsemediğini ilan etmek;reddetmek|v|society|The group issued a statement to disavow the spokesperson's remarks.|Grup, sözcünün sözlerini benimsemediğini bir açıklamayla duyurdu.
+innocuous|zararsız;masum|adj|general|The remark seemed innocuous at the time.|Söz o anda zararsız görünmüştü.
+fob off|başından savmak;oyalamak|pv|people|They tried to fob us off with a vague explanation.|Bizi belirsiz bir açıklamayla başlarından savmaya çalıştılar.
+paper over|üstünü örtmek;gizlemek|pv|business|The merger papered over deep disagreements between the teams.|Birleşme, ekipler arasındaki derin anlaşmazlıkların üstünü örttü.
+ferret out|araştırıp ortaya çıkarmak;izini sürüp bulmak|pv|media|The journalist ferreted out details missing from the official report.|Gazeteci resmî raporda yer almayan ayrıntıları araştırıp ortaya çıkardı.
+weasel out of|kurnazlıkla sıyrılmak;bahanelerle kaçmak|pv|character|He tried to weasel out of a commitment he had made.|Verdiği sözden bahaneler uydurup sıyrılmaya çalıştı.
+eke out|kıt kaynakla güçlükle sağlamak;kıt kanaat sürdürmek|pv|finance|They eked out a living by selling vegetables at the market.|Pazarda sebze satarak geçimlerini güçlükle sağladılar.
+hive off|bir birimi ayırmak;bir bölümü bağımsızlaştırmak|pv|business|The company decided to hive off its logistics division.|Şirket lojistik birimini ayrı bir işletmeye dönüştürmeye karar verdi.
+cotton on to|sonradan farkına varmak;sonunda anlamak|pv|people|It took him a while to cotton on to what we were doing.|Ne yaptığımızı anlaması biraz zaman aldı.
+winnow down|eleyerek azaltmak;ayıklayıp daraltmak|pv|work|The panel winnowed down the list to three candidates.|Kurul eleme yaparak listeyi üç adaya indirdi.
