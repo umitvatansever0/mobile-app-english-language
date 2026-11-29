@@ -252,6 +252,7 @@ class _SessionScreenState extends State<SessionScreen> {
     final showWord = widget.mode != StudyMode.listen;
     final compact = _compact;
     final prompt = widget.mode == StudyMode.typeEn ? _w.mainTr : _w.en;
+    final pronunciation = _w.pronunciation;
     return ChunkyCard(
       key: ValueKey('q$_i'),
       lip: 7,
@@ -269,6 +270,10 @@ class _SessionScreenState extends State<SessionScreen> {
           )
         else
           Text('Dinle ve yaz', style: TextStyle(fontSize: 28, fontWeight: FontWeight.w900, color: pal.muted)),
+        if (!_reverse && pronunciation != null) ...[
+          const SizedBox(height: 4),
+          Text('Okunuşu: $pronunciation', style: TextStyle(color: pal.muted, fontWeight: FontWeight.w700)),
+        ],
         SizedBox(height: compact ? 10 : 18),
         if (widget.mode != StudyMode.typeEn)
           _SpeakButton(
@@ -331,6 +336,7 @@ class _SessionScreenState extends State<SessionScreen> {
     };
     final meaning = _reverse ? _w.en : _w.mainTr;
     final others = _reverse ? _w.tr : _w.tr.skip(1).toList();
+    final pronunciation = _w.pronunciation;
 
     return Container(
       width: double.infinity,
@@ -378,6 +384,8 @@ class _SessionScreenState extends State<SessionScreen> {
                   children: [
                     Text(meaning, style: TextStyle(fontSize: 32, fontWeight: FontWeight.w900, color: pal.ink)),
                     Text(_reverse ? _w.mainTr : _w.en, style: TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: pal.muted)),
+                    if (pronunciation != null)
+                      Text('Okunuşu: $pronunciation', style: TextStyle(color: pal.muted, fontWeight: FontWeight.w700)),
                   ],
                 ),
               ),

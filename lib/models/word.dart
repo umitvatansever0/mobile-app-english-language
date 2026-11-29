@@ -86,6 +86,7 @@ class Word {
     required this.topic,
     required this.exampleEn,
     required this.exampleTr,
+    this.pronunciation,
     this.synonyms = const [],
     this.antonyms = const [],
     this.isCustom = false,
@@ -101,6 +102,7 @@ class Word {
   final String topic;
   final String exampleEn;
   final String exampleTr;
+  final String? pronunciation;
 
   /// İngilizce eş anlamlılar ve zıt anlamlılar (boş olabilir).
   final List<String> synonyms;
@@ -118,6 +120,7 @@ class Word {
         topic: j['topic'] as String,
         exampleEn: j['exEn'] as String? ?? '',
         exampleTr: j['exTr'] as String? ?? '',
+        pronunciation: j['pron'] as String?,
         synonyms: (j['syn'] as List?)?.cast<String>() ?? const [],
         antonyms: (j['ant'] as List?)?.cast<String>() ?? const [],
         isCustom: j['custom'] as bool? ?? false,
@@ -132,6 +135,7 @@ class Word {
         'topic': topic,
         'exEn': exampleEn,
         'exTr': exampleTr,
+        if (pronunciation != null) 'pron': pronunciation,
         if (synonyms.isNotEmpty) 'syn': synonyms,
         if (antonyms.isNotEmpty) 'ant': antonyms,
         'custom': isCustom,

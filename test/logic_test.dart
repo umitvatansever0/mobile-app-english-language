@@ -196,6 +196,15 @@ void main() {
       }
     });
 
+    test('yayındaki kartların yazılı okunuşları korunur', () {
+      final published = words.where((word) => word.pronunciation != null);
+      expect(published.length, greaterThanOrEqualTo(1386));
+      final apple = words.singleWhere((word) => word.id == 'a1_apple_n');
+      expect(apple.pronunciation, isNotEmpty);
+      expect(Word.fromJson(apple.toJson()).pronunciation, apple.pronunciation);
+      expect(words.singleWhere((word) => word.id == 'a1_spoon_n').pronunciation, isNull);
+    });
+
     test('phrasal verb filtresi tüm seviyelerde çalışır ve eski kimlikleri korur', () {
       final now = DateTime(2026, 10, 26);
       for (final level in levelOrder) {

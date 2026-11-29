@@ -6,6 +6,7 @@ Satır biçimi: en|tr1;tr2|pos|topic|example_en|example_tr
 Ek dosya data_src/extra_<seviye>.txt (isteğe bağlı), her satır:
   en|pos|ek_türkçe_anlamlar|eş_anlamlılar|zıt_anlamlılar   (listeler ; ile)
 Ek anlamlar ana listenin sonuna eklenir; eş/zıt anlamlılar İngilizcedir.
+data_src/pronunciations.tsv varsa, kayıt kimliği ve yazılı okunuş içerir.
 '(verb)' / '(adj)' gibi parantezli ekler gösterimden çıkarılır, sadece benzersiz
 kimlik için kullanılır.
 """
@@ -28,6 +29,18 @@ def split(s):
     return [a.strip() for a in s.split(";") if a.strip()]
 
 words, seen, errors = [], set(), []
+pronunciations = {}
+pronunciation_file = ROOT / "data_src" / "pronunciations.tsv"
+if pronunciation_file.exists():
+    for ln, line in enumerate(pronunciation_file.read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip() or line.startswith("#"):
+            continue
+        parts = line.split("\t")
+        if len(parts) != 2 or not all(part.strip() for part in parts) or parts[0] in pronunciations:
+            errors.append(f"{pronunciation_file.name}:{ln}: geçersiz veya tekrarlanan okunuş kaydı")
+            continue
+        pronunciations[parts[0]] = parts[1]
+
 extras = {}  # (en, pos) -> (ek_tr, syn, ant)
 for lvl in LEVELS:
     f = ROOT / "data_src" / f"extra_{lvl}.txt"
@@ -81,6 +94,8 @@ for lvl in LEVELS:
             ant = ex[4]
         w = {"id": wid, "en": en, "tr": answers, "pos": pos, "level": lvl.upper(),
              "topic": topic, "exEn": ex_en, "exTr": ex_tr}
+        if wid in pronunciations:
+            w["pron"] = pronunciations[wid]
         if syn:
             w["syn"] = syn
         if ant:
@@ -90,6 +105,9 @@ for lvl in LEVELS:
 for key, ex in extras.items():
     if key not in used:
         errors.append(f"extra_{ex[0]}.txt:{ex[1]}: '{key[0]}' ({key[1]}) ana listede yok")
+
+for wid in sorted(pronunciations.keys() - seen):
+    errors.append(f"{pronunciation_file.name}: '{wid}' ana listede yok")
 
 if errors:
     print("\n".join(errors)); sys.exit(1)

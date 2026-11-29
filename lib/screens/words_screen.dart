@@ -230,6 +230,8 @@ class _WordDetail extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text('${word.pos.label} · ${word.level} · ${topicLabels[word.topic] ?? word.topic}', style: TextStyle(color: cs.onSurfaceVariant)),
+                    if (word.pronunciation case final pronunciation?)
+                      Text('Okunuşu: $pronunciation', style: TextStyle(color: cs.onSurfaceVariant, fontWeight: FontWeight.w600)),
                     const SizedBox(height: 12),
                     Text(word.tr.join(', '), style: TextStyle(fontSize: 20, color: cs.primary, fontWeight: FontWeight.w700)),
                   ],
